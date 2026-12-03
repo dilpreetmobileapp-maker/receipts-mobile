@@ -46,3 +46,6 @@ app.*.map.json
 
 # Local design screenshot exports (goldens stay under test/)
 /FinanceBee-design-screenshots*
+
+# Accidental local zip under web/
+/web/FinanceBee-design-screenshots.zip
